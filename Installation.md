@@ -27,6 +27,10 @@ sudo yum update
 sudo yum install shadowsocks-qt5
 ```
 
+## Debian
+
+[Debian CN](https://github.com/debiancn/repo)
+
 ## Arch
 
 [Community](https://www.archlinux.org/packages/community/x86_64/shadowsocks-qt5/)
